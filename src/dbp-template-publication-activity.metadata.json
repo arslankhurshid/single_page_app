@@ -1,0 +1,19 @@
+{
+  "element": "dbp-template-publication-activity",
+  "module_src": "dbp-template-publication-activity.js",
+  "routing_name": "publication-activity",
+  "name": {
+    "en": "Publication Activity",
+    "de": "List Publikationen"
+  },
+  "short_name": {
+    "en": "Publication Activity",
+    "de": "List Publikationen"
+  },
+  "description": {
+    "en": "Displays a list of publications from the backend API.",
+    "de": "Zeigt Publikationen aus dem Backend an."
+  },
+  "keywords": ["publications", "api", "example"],
+  "subscribe": "lang,auth,entry-point-url"
+}

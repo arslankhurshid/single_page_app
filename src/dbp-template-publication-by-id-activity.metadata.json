@@ -1,0 +1,19 @@
+{
+  "element": "dbp-template-publication-by-id-activity",
+  "module_src": "dbp-template-publication-by-id-activity.js",
+  "routing_name": "publication-by-id-activity",
+  "name": {
+    "en": "Publication by ID Activity",
+    "de": "Publikation nach ID"
+  },
+  "short_name": {
+    "en": "Publication by ID",
+    "de": "Publikation ID"
+  },
+  "description": {
+    "en": "Fetches a single publication by its identifier from the backend API.",
+    "de": "Lädt eine einzelne Publikation anhand der ID aus dem Backend."
+  },
+  "keywords": ["publication", "api", "fetch", "id"],
+  "subscribe": "lang,auth,entry-point-url,publication-id"
+}

@@ -1,17 +1,17 @@
 {
     "name": {
-        "de": "Frontend Template App",
-        "en": "Frontend Template App"
+        "de": "Single Page Application for Middleware API Integration",
+        "en": "Single Page Application für Middleware API Integration"
     },
     "short_name": {
-        "de": "Frontend Template App",
-        "en": "Frontend Template App"
+        "de": "Single Page Application",
+        "en": "Single Page Application"
     },
     "description": {
-        "de": "Das ist eine Frontend Template App. Mit dieser kann man die Frontendentwicklung für Digitial Blueprint starten.",
-        "en": "This is a frontend template app. With this app you can start the frontend development for Digitial Blueprint."
+        "de": "Das ist eine Single Page Application für Middleware API Integration.",
+        "en": "This is a Single Page Application for Middleware API Integration."
     },
     "routing_name": "frontend-template-app",
-    "activities": [{"path": "dbp-template-activity.metadata.json"}],
+    "activities": [{"path": "dbp-template-activity.metadata.json"},{"path": "dbp-template-publication-activity.metadata.json"},{"path": "dbp-template-publication-by-id-activity.metadata.json"}],
     "attributes": []
 }
